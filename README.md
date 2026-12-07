@@ -22,4 +22,4 @@
 
 ---
 
-<img src="https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books/blob/master/Javascript/Mai_Sakurajima_Holding_Eloquent_Javascript.png" title="lol" alt="lol"/>
+<!-- <img src="https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books/blob/master/Javascript/Mai_Sakurajima_Holding_Eloquent_Javascript.png" title="lol" alt="lol"/> -->
